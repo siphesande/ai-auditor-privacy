@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — AI Visibility Auditor</title>
+  <style>
+    body {
+      font-family: Georgia, serif;
+      max-width: 760px;
+      margin: 60px auto;
+      padding: 0 24px;
+      line-height: 1.8;
+      color: #1a1a1a;
+      font-size: 17px;
+    }
+    h1 { font-size: 26px; margin-bottom: 4px; }
+    h2 { font-size: 19px; margin-top: 40px; border-bottom: 1px solid #ddd; padding-bottom: 6px; }
+    p.date { color: #666; font-size: 14px; margin-top: 0; }
+    ul { margin: 12px 0; padding-left: 24px; }
+    li { margin-bottom: 6px; }
+    code { background: #f4f4f4; padding: 2px 6px; border-radius: 4px; font-size: 14px; }
+    a { color: #1a56db; }
+  </style>
+</head>
+<body>
+
+  <h1>Privacy Policy — AI Visibility Auditor Chrome Extension</h1>
+  <p class="date">Last updated: April 2026</p>
+
+  <h2>Overview</h2>
+  <p>AI Visibility Auditor is a Chrome browser extension that analyses websites for AI visibility signals. This policy explains what data the extension accesses, how it is used, and your rights as a user.</p>
+
+  <h2>What data the extension accesses</h2>
+  <p>When you submit a URL for auditing, the extension reads the following from that webpage:</p>
+  <ul>
+    <li>HTML content, text, and headings</li>
+    <li>Meta tags (title, description, Open Graph, Twitter Card)</li>
+    <li>Structured data (JSON-LD schema blocks)</li>
+    <li>Links (internal and external)</li>
+    <li>Images and their alt text</li>
+    <li>Page language attributes</li>
+  </ul>
+  <p>The extension also fetches publicly accessible files from the submitted domain, specifically:</p>
+  <ul>
+    <li><code>/llms.txt</code></li>
+    <li><code>/robots.txt</code></li>
+    <li><code>/sitemap.xml</code></li>
+    <li><code>/ai.txt</code></li>
+    <li><code>/.well-known/openai-domain-verification.txt</code></li>
+  </ul>
+  <p>This data is used solely to calculate an AI visibility score and generate improvement recommendations for the page you chose to audit.</p>
+
+  <h2>What data is NOT collected</h2>
+  <p>The extension does not collect:</p>
+  <ul>
+    <li>Your name, email address, or any personally identifiable information</li>
+    <li>Passwords, login credentials, or authentication tokens</li>
+    <li>Financial or payment information</li>
+    <li>Health information</li>
+    <li>Your browsing history or the list of sites you visit</li>
+    <li>Your physical location or IP address</li>
+    <li>Keystrokes, mouse movements, or clicks outside the extension popup</li>
+    <li>Private messages, emails, or communications of any kind</li>
+  </ul>
+  <p>The extension only processes content from URLs you explicitly type into the audit field and manually submit. It never runs automatically in the background on pages you visit.</p>
+
+  <h2>How data is stored</h2>
+  <p>Audit results, your score history, marked-as-fixed items, and your selected site-type preference are stored locally on your device using Chrome's built-in <code>chrome.storage.local</code> API.</p>
+  <p>This data:</p>
+  <ul>
+    <li>Never leaves your device</li>
+    <li>Is never transmitted to any server, database, or third party</li>
+    <li>Is never sold, shared, or monetised in any way</li>
+    <li>Can be cleared at any time by removing the extension from Chrome</li>
+  </ul>
+
+  <h2>Data transmission</h2>
+  <p>The extension's background service worker makes direct HTTP requests from your browser to the URL you submit for auditing. This is equivalent to you opening that URL in a browser tab yourself. No audit data, results, or page content is sent to any server operated by the extension developer.</p>
+  <p>There is no backend API. There is no analytics service. There is no crash reporting service. The extension operates entirely offline after installation.</p>
+
+  <h2>Third-party services</h2>
+  <p>This extension does not use any third-party services, SDKs, analytics platforms, advertising networks, or tracking tools.</p>
+
+  <h2>Children's privacy</h2>
+  <p>This extension is not directed at children under 13 and does not knowingly collect any information from children.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes in a future version of the extension, the updated policy will be published at this URL with a new "Last updated" date. Continued use of the extension after changes constitutes acceptance of the updated policy.</p>
+
+  <h2>Contact</h2>
+  <p>If you have questions about this privacy policy, please contact:</p>
+  <p>
+    Sphe Malgas<br>
+    <a href="mailto:smmediatechtwo@gmail.com">smmediatechtwo@gmail.com</a>
+  </p>
+
+</body>
+</html>
